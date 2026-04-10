@@ -1,0 +1,149 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont;
+
+  --bg-color-primary: #f1f5f9;
+  --bg-color-secundary: #ffffff;
+
+  --text-title: #1e293b;
+  --text-muted: #64748b;
+  --text-header: #ecfdf5;
+
+  --border-card: #cbd5e1;
+  --shadow-main: rgba(0, 0, 0, 0.08);
+  --shadow-soft: rgba(0, 0, 0, 0.04);
+
+  --gold-main: #d4af37;
+  --gold-soft: #fff8dc;
+
+}
+
+body {
+  background-color: var(--bg-color-primary);
+}
+
+header,
+footer {
+  background-color: #2e8b57;
+  text-align: center;
+}
+
+header {
+  justify-items: center;
+}
+
+footer {
+  padding: 20px;
+}
+
+h1,
+h2 {
+  color: var(--text-header);
+}
+
+h1 {
+  align-self: center;
+  font-size: 40px;
+  padding: 1.3rem;
+}
+
+h2 {
+  align-self: center;
+  font-size: 25px;
+  padding: 1.3rem;
+}
+
+#item-container {
+  max-width: 1100px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  align-self: center;
+  gap: 1rem;
+  margin: 1rem auto;
+  padding: 1rem;
+}
+
+.search-bar {
+  width: 100%;
+  max-width: 400px;
+
+  display: block;
+  margin: 1.5rem auto;
+
+  padding: 12px 16px;
+
+  border: 1px solid #cbd5e1;
+  border-radius: 12px;
+
+  font-size: 16px;
+
+  background-color: #ffffff;
+  color: #1e293b;
+
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+
+  transition: all 0.2s ease;
+}
+
+.item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 1.5rem;
+
+  background-color: var(--bg-color-secundary);
+  border-radius: 16px;
+  box-shadow:
+    0 4px 6px -1px var(--shadow-main),
+    0 2px 4px -1px var(--shadow-soft);
+  border: 1px solid var(--border-card);
+  transition: transform 0.2s ease-in-out;
+
+  h3 {
+    color: var(--text-title);
+    margin-bottom: 0.5rem;
+    font-size: 1.5rem;
+    align-self: center;
+    padding: 1.3rem;
+  }
+
+  p {
+    margin: 2px 0;
+    color: var(--text-muted);
+    font-size: 1rem;
+  }
+}
+
+.item:hover {
+  transform: translateY(-5px) scale(1.02);
+  ;
+}
+
+.destacado {
+  border: 2px solid var(--gold-main);
+  background-color: var(--gold-soft);
+}
+
+.no-favorite {
+  color: gray;
+  font-size: 20px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.no-favorite:hover {
+  transform: scale(1.2);
+}
+
+.favorite {
+  color: gold;
+  font-size: 30px;
+}
